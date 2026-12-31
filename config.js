@@ -1,4 +1,5 @@
-window.TIYAN_CONFIG = {
+window.SITE_CONFIG = {
+  "name": "رضوى",
   "birth": {
     "d": 29,
     "m": 12,
@@ -9,51 +10,51 @@ window.TIYAN_CONFIG = {
   "endpoint": "https://script.google.com/macros/s/AKfycbzMLpfkc6GxxVZAjxaWsiCMbNFLHr45kRDWqD6zYNAs3y4jsAixK6_vHzNQCEf78tyXlg/exec",
   "hero": "انا بحبك اوي ومش عارف ازاي حبيتك كدا انا معاكي وفي ضهرك كل سنة وانتي حبيبتي وبنتي ومراتي وربنا يخليني ليكي يارب وميحرمكيش مني.",
   "photos": [
-      {
-        "f": "img/d/87f7c594ab20527a7530d279.bin",
-        "iv": "IC/cX1/JC0XhKH21",
-        "note": "كل سنة وانتي معايا… وكل سنة بحبك أكتر."
-      },
-      {
-        "f": "img/d/5d5b2f405791155345426bc6.bin",
-        "iv": "3D2pyQy1g2IOGtZ2",
-        "note": "أحبك في ختام السنة وفي بداية العام الجديد، وحتى نهاية العمر"
-      },
-      {
-        "f": "img/d/6bc17c1750674e911d9c4678.bin",
-        "iv": "QsO3osI57z+3wECe",
-        "note": "انتي النهاية لعامي القديم، وانتي البداية لعامي الجديد"
-      },
-      {
-        "f": "img/d/246e10a33fadbb150de2a7fc.bin",
-        "iv": "kkPo8ok2nwlqqC9r",
-        "note": "انتهى عام أحببتك فيه، وسيبدأ عام جديد أحبك فيه أكثر"
-      },
-      {
-        "f": "img/d/53ca99618eaddd4f8405a8bc.bin",
-        "iv": "hFnJfiKyLTGqVXf5",
-        "note": "تبدأُ فيك وتنتهي فيك"
-      },
-      {
-        "f": "img/d/71840315e79f4f573c9f4952.bin",
-        "iv": "jc9W0OxOOLz12oWQ",
-        "note": "سأكتفي بوجودك معي يا منوة الروح في العام الجديد"
-      },
-      {
-        "f": "img/d/4570571778fd66374b19ad0a.bin",
-        "iv": "jyM12fzDC51N+V2d",
-        "note": "أن نبقى معاً تحت ظل هذا الحب لأيام، لشهور، ولأعوام لا تُعد"
-      },
-      {
-        "f": "img/d/da175cde1b50e44205a76f57.bin",
-        "iv": "uCYVlebVARVezrW7",
-        "note": "كل ليلة حبك بيكبر في صدري… مش بس اثناشر شهر، ده عمر"
-      },
-      {
-        "f": "img/d/3de30ac5d32fb8a13e4e64a9.bin",
-        "iv": "9+6/sAlBOZHiD8iD",
-        "note": "سنة عدت وأنا كل يوم بحبك أكتر من اللي قبله."
-      }
+    {
+      "f": "img/d/b6423aff4305a6a2bd9e6c23.bin",
+      "iv": "IAu07wguM57Ol3Fo",
+      "note": "كل سنة وانتي معايا… وكل سنة بحبك أكتر."
+    },
+    {
+      "f": "img/d/2ecc031227f96e46b1445b3e.bin",
+      "iv": "elykHqp5S2DNgFig",
+      "note": "أحبك في ختام السنة وفي بداية العام الجديد، وحتى نهاية العمر"
+    },
+    {
+      "f": "img/d/581f7b4cf70ffc78468521fd.bin",
+      "iv": "hJOfMRZ2JqCgP4s4",
+      "note": "انتي النهاية لعامي القديم، وانتي البداية لعامي الجديد"
+    },
+    {
+      "f": "img/d/ec930d8a5b727c0bc9d7d7f5.bin",
+      "iv": "SiW1QglCLX2kbctA",
+      "note": "انتهى عام أحببتك فيه، وسيبدأ عام جديد أحبك فيه أكثر"
+    },
+    {
+      "f": "img/d/a41e612084efa8d70c63c7a7.bin",
+      "iv": "+0kOiqxiXeq5CeFM",
+      "note": "تبدأُ فيك وتنتهي فيك"
+    },
+    {
+      "f": "img/d/8444fa89a4af3a582da06079.bin",
+      "iv": "wLkxuoZUQhXHyiVO",
+      "note": "سأكتفي بوجودك معي يا منوة الروح في العام الجديد"
+    },
+    {
+      "f": "img/d/7ec407079ed24667e50253b5.bin",
+      "iv": "G64+MB708J1LyrIC",
+      "note": "أن نبقى معاً تحت ظل هذا الحب لأيام، لشهور، ولأعوام لا تُعد"
+    },
+    {
+      "f": "img/d/d93a8e964d631b5a3d5f2de2.bin",
+      "iv": "DnbhpsVw3gJHlu4k",
+      "note": "كل ليلة حبك بيكبر في صدري… مش بس اثناشر شهر، ده عمر"
+    },
+    {
+      "f": "img/d/1f8a181d6815c845393c37b7.bin",
+      "iv": "oTTq1p8Ck8L0fSUE",
+      "note": "سنة عدت وأنا كل يوم بحبك أكتر من اللي قبله."
+    }
   ],
   "lines": [
     "لو رجعوا السنة تاني، هختارك من أول يوم.",

@@ -1,5 +1,5 @@
 /* ═══════════════════════════════════════════════
-   TIYAN · birthday — burgundy & gold
+   birthday — burgundy & gold
    ═══════════════════════════════════════════════ */
 :root{
   --gold:#D9B36A;
@@ -360,7 +360,7 @@ body::before{
 .step-in{animation:stepIn .85s var(--ease) both}
 @keyframes stepIn{from{opacity:0;transform:translateY(22px) scale(.985)}to{opacity:1;transform:none}}
 
-/* ══════════ hearts drag · 17 → TIYAN (3ASHIK) ══════════ */
+/* ══════════ hearts drag · 17 → قلبين ══════════ */
 .hrow{position:relative;height:96px;margin:22px 4px 0}
 .hrow .line{position:absolute;left:0;right:0;top:38px;height:2px;background:rgba(255,255,255,.12);border-radius:2px}
 .hrow .ecg{position:absolute;left:0;right:0;top:16px;height:46px;width:100%;overflow:visible}

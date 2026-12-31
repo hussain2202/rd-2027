@@ -1,4 +1,4 @@
-/* ══════════ TIYAN · birthday v2 ══════════ */
+/* ══════════ birthday v2 ══════════ */
 (function () {
   'use strict';
 
@@ -8,9 +8,9 @@
 
   var MONTHS = ['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
 
-  var PUB = window.TIYAN_CONFIG || {};
+  var PUB = window.SITE_CONFIG || {};
   var FALLBACK_MSG = [
-    'كل سنة وانتي بخير يا تيان، وكل سنة ضحكتك تفضل أحلى من اللي قبلها.',
+    (PUB.name ? 'كل سنة وانتي بخير يا ' + PUB.name + '، وكل سنة ضحكتك تفضل أحلى من اللي قبلها.' : 'كل سنة وانتي بخير، وكل سنة ضحكتك تفضل أحلى من اللي قبلها.'),
     'انتي من الناس اللي الواحد بيبقى مبسوط إنهم في حياته، وخلاص كده.',
     'بتضحكي، وخفيفة، ومحدش زيك… وأحسن أسكت هنا.',
     'يا رب السنة الجاية تكون أهدى عليكي، وتقرّبك من كل حاجة نفسك فيها.',
@@ -173,7 +173,7 @@
     if (inp) inp.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); tryUnlock(); } });
   })();
 
-  /* ── hearts drag · 17 → TIYAN (3ASHIK) ── */
+  /* ── hearts drag · 17 → قلبين ── */
   var hrow = $('#hrow'), heartMe = $('#heartMe'), ecgPath = $('#ecgPath'), slHint = $('#slHint');
   var dragP = 0, dragDone = false, sActive = false, sStart = 0, sBase = 0, sSign = 1;
 
@@ -513,7 +513,7 @@
 
   /* ── photos · fullscreen stack ── */
   var stack = $('#stack'), mdots = $('#mdots'), active = 0, LIST = [];
-  var stackImgs = [], V = window.TIYAN_VAULT;
+  var stackImgs = [], V = window.SITE_VAULT;
 
   /* صورة واحدة بتتفك عند الحاجة — objectURL بيتشال بعد ما تخرج من الشاشة */
   function warmStack(i) {
@@ -1152,7 +1152,7 @@
   /* الزرار بيعكس حالة الصوت الحقيقية — مش حالة متخزنة */
   var IN_APP = /FBAN|FBAV|FB_IAB|Instagram|WhatsApp|TikTok|musical_ly|Line\/|Twitter/i.test(navigator.userAgent || '');
   /* المسار المطلق — جوه متصفح التطبيقات المسار النسبي ساعات بيتحل غلط */
-  var BUILD = 'rd20261231c';
+  var BUILD = 'rd20261231cx';
   function absUrl(u) {
     var out;
     try { out = new URL(u, location.href).href; } catch (e) { out = u; }
@@ -1325,7 +1325,7 @@
     lock.style.display = 'none';
     main.style.display = 'none';
     $('#admin').hidden = false;
-    document.title = 'لوحة التحكم · TIYAN';
+    document.title = 'لوحة التحكم';
     var mb = $('#musicBtn'); if (mb) mb.style.display = 'none';
 
     $$('.tab').forEach(function (t) {
@@ -1877,7 +1877,7 @@
         voices: CFG.voices.map(function (x) { return { f: x.f, title: x.title || '' }; }),
         msg: CFG.msg
       };
-      return '/* TIYAN · إعدادات الموقع */\nwindow.TIYAN_CONFIG = ' + JSON.stringify(o, null, 2) + ';\n';
+      return '/* إعدادات الموقع */\nwindow.SITE_CONFIG = ' + JSON.stringify(o, null, 2) + ';\n';
     }
 
     function randName() {
@@ -2043,7 +2043,7 @@
     g.hidden = false;
     lock.style.display = 'none';
     main.style.display = 'none';
-    document.title = 'لوحة التحكم · TIYAN';
+    document.title = 'لوحة التحكم';
     var inp = $('#admCode');
     if (inp) setTimeout(function () { try { inp.focus(); } catch (e) {} }, 80);
   }

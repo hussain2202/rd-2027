@@ -42,7 +42,7 @@
   var cv = document.getElementById('dotCanvas');
   if (!cv || !cv.getContext) return;
   var ctx = cv.getContext('2d');
-  var WORDS = ['كل سنة', 'كل سنة وانتي طيبة يا أغلى ما ليا', 'وكل سنة وانتي معايا', 'تيان'];
+  var WORDS = ['كل سنة', 'كل سنة وانتي طيبة يا أغلى ما ليا', 'وكل سنة وانتي معايا', (window.SITE_CONFIG && window.SITE_CONFIG.name) || 'رضوى'];
   var GOLD = ['#F3DCAC', '#D9B36A', '#EBCE92', '#C79E52', '#FFF1D2'];
   var dots = [], stray = [], W = 0, H = 0, ratio = 1;
   var wordIdx = 0, t0 = 0, raf = null, running = false, stamp = 0;
@@ -250,10 +250,10 @@
   else window.addEventListener('load', ready);
 })();
 
-/* ── 3 · الكلام اللي ورا صور تيان ───────────── */
+/* ── 3 · الكلام اللي ورا صور رضوى ───────────── */
 (function () {
   function build() {
-    var CFG = window.TIYAN_CONFIG || {};
+    var CFG = window.SITE_CONFIG || {};
     var lines = CFG.backdrop || [];
     if (!lines.length) return;
     var hosts = [];

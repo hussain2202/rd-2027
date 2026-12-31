@@ -44,7 +44,7 @@
   .cd-bx b.tick{animation:none}
 }
 
-/* ── الكلام اللي ورا صور تيان ── */
+/* ── الكلام اللي ورا صور رضوى ── */
 .has-back{position:relative;overflow:hidden}
 .album.has-back{overflow:hidden;border-radius:var(--r)}
 .album.has-back > .ph{position:relative;z-index:1}
@@ -86,7 +86,7 @@
 }
 .fld input::placeholder{letter-spacing:.2em;color:var(--ink-3)}
 
-/* سطر Hussain لما حسين يوصل لتيان */
+/* سطر Hussain لما حسين يوصل لرضوى */
 .hint.is-done-line {
   font-size: 15px;
   line-height: 1.85;
@@ -110,7 +110,7 @@ body.no-scroll { overflow: hidden; }
 }
 .sec-shots.is-fs .stack { height: 100dvh; }
 
-/* المسافة بين حسين وتيان أقرب */
+/* المسافة بين حسين ورضوى أقرب */
 .hrow { max-width: 128px; margin-left: auto; margin-right: auto; }
 .hrow .h.her { touch-action: none; cursor: grab; }
 .hrow .h.her:active { cursor: grabbing; }

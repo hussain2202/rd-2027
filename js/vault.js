@@ -1,12 +1,12 @@
 /* ═══════════════════════════════════════════════════════════════
-   TIYAN · vault — تشفير الصور في المتصفح
+   vault — تشفير الصور في المتصفح
    AES-GCM 256 + مفتاح مشتق بـ PBKDF2-SHA256 من (تاريخ الميلاد + كلمة السر)
    الصور بتتخزن في الريبو كبلوبات مشفرة (.bin) — مفيش jpg خام.
    ═══════════════════════════════════════════════════════════════ */
 (function () {
   'use strict';
 
-  var CFG = window.TIYAN_CONFIG || {};
+  var CFG = window.SITE_CONFIG || {};
   var SUB = window.crypto && window.crypto.subtle;
 
   function b64ToBuf(s) {
@@ -42,7 +42,7 @@
     var v = vaultCfg();
     if (!v.salt) return Promise.reject(new Error('no salt'));
     var enc = new TextEncoder();
-    var material = 'TIYAN|' + birthStr() + '|' + (pass || '');
+    var material = 'SITE|' + birthStr() + '|' + (pass || '');
     return SUB.importKey('raw', enc.encode(material), 'PBKDF2', false, ['deriveKey'])
       .then(function (base) {
         return SUB.deriveKey(
@@ -54,7 +54,7 @@
 
   function verifierOf(pass) {
     var enc = new TextEncoder();
-    return SUB.digest('SHA-256', enc.encode('TIYAN-VERIFY|' + vaultCfg().salt + '|' + (pass || '')))
+    return SUB.digest('SHA-256', enc.encode('SITE-VERIFY|' + vaultCfg().salt + '|' + (pass || '')))
       .then(hexOf);
   }
 
@@ -123,7 +123,7 @@
 
   function lock() { key = null; keyPromise = null; releaseAll(); }
 
-  window.TIYAN_VAULT = {
+  window.SITE_VAULT = {
     setKey: setKey,
     ready: ready,
     src: src,
