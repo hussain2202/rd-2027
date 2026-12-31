@@ -578,7 +578,7 @@
         front.appendChild(im);
         stackImgs[i] = im;
       }
-      var note = (item && item.note) ? String(item.note).trim() : (captionLines()[i] || '');
+      var note = (item && item.note) ? String(item.note).trim() : '';
       inner.appendChild(front);
       if (note) {
         var back = document.createElement('div'); back.className = 'face back';
@@ -603,6 +603,13 @@
 
       var d = document.createElement('i');
       mdots.appendChild(d);
+    });
+    captionLines().forEach(function (txt, i) {
+      var q = quoteCard(txt, i);
+      q.setAttribute('role', 'button');
+      q.setAttribute('tabindex', '0');
+      q.addEventListener('click', function () { go(1); });
+      stack.appendChild(q);
     });
     layout();
   }
@@ -717,7 +724,7 @@
       captionLines().forEach(function (txt, i) { albumEl.appendChild(quoteCard(txt, i)); });
       return;
     }
-    if (gtitle) gtitle.textContent = LIST.length + ' صورة من سنة عدت';
+    if (gtitle) gtitle.textContent = captionLines().length ? 'صور وكلام من سنة عدت' : (LIST.length + ' صورة من سنة عدت');
     if (ghint) ghint.hidden = false;
     LIST.forEach(function (item, i) {
       var card = document.createElement('div');
@@ -735,7 +742,7 @@
         else { im.classList.add('is-enc'); watchGrid(im, item, i); }
         front.appendChild(im);
       }
-      var note = (item && item.note) ? String(item.note).trim() : (captionLines()[i] || '');
+      var note = (item && item.note) ? String(item.note).trim() : '';
       inner.appendChild(front);
       if (note) {
         var back = document.createElement('div'); back.className = 'face back';
@@ -760,6 +767,8 @@
 
       albumEl.appendChild(card);
     });
+    /* الكلام اللي مالوش صورة يفضل كارت زي ما هو، بعد الصور */
+    captionLines().forEach(function (txt, i) { albumEl.appendChild(quoteCard(txt, i)); });
   }
 
   /* ── days counter (من تاريخ الميلاد) ── */
@@ -1143,7 +1152,7 @@
   /* الزرار بيعكس حالة الصوت الحقيقية — مش حالة متخزنة */
   var IN_APP = /FBAN|FBAV|FB_IAB|Instagram|WhatsApp|TikTok|musical_ly|Line\/|Twitter/i.test(navigator.userAgent || '');
   /* المسار المطلق — جوه متصفح التطبيقات المسار النسبي ساعات بيتحل غلط */
-  var BUILD = 'rd20261231b';
+  var BUILD = 'rd20261231c';
   function absUrl(u) {
     var out;
     try { out = new URL(u, location.href).href; } catch (e) { out = u; }
