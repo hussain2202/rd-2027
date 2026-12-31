@@ -28,6 +28,7 @@
   var BASE = {
     birth: PUB.birth || { d: 29, m: 12, y: 2009 },
     photos: normPhotos(PUB.photos),
+    lines: Array.isArray(PUB.lines) ? PUB.lines.slice() : [],
     voice: PUB.voice || null,
     song: PUB.song || null,
     songs: Array.isArray(PUB.songs) ? PUB.songs.slice() : [],
@@ -50,6 +51,7 @@
       var o = JSON.parse(raw);
       if (o.birth) base.birth = o.birth;
       if (o.photos) base.photos = normPhotos(o.photos);
+      if (Array.isArray(o.lines)) base.lines = o.lines;
       if ('voice' in o) base.voice = o.voice || null;
       if (Array.isArray(o.voices)) base.voices = o.voices;
       if (Array.isArray(o.songs)) base.songs = o.songs;
@@ -1859,6 +1861,7 @@
         photos: CFG.photos.map(function (p) {
           return p.f ? { f: p.f, iv: p.iv, note: p.note || '' } : { src: p.src, note: p.note || '' };
         }),
+        lines: (CFG.lines || []),
         voice: (CFG.voices[0] && CFG.voices[0].f) || CFG.voice || '',
         song: (CFG.songs[0] && CFG.songs[0].f) || CFG.song || '',
         songs: CFG.songs.map(function (x) { return { f: x.f, title: x.title || '' }; }),
